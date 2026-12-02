@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#fff4e9">
+    <title>Miso's Corner</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="game.js" defer></script>
+  </head>
+  <body>
+    <main class="app">
+      <header class="topbar">
+        <a class="back-link" href="/calculator" aria-label="Back to calculator">←</a>
+        <a class="wordmark" href="#" aria-label="Miso's Corner home">
+          <span class="wordmark__icon" aria-hidden="true">✿</span>
+          <span>MISO'S CORNER</span>
+        </a>
+        <span class="topbar__tag">YOUR PET</span>
+      </header>
+
+      <section class="pet-card" aria-label="Miso the virtual cat">
+        <div class="pet-card__top">
+          <div>
+            <p class="eyebrow">YOUR LITTLE PAL</p>
+            <h1>Miso</h1>
+          </div>
+          <div class="mood" id="mood" aria-live="polite">
+            <span class="mood__dot"></span>
+            <span id="mood-text">Ready to play</span>
+          </div>
+        </div>
+
+        <div class="scene" id="scene">
+          <div class="sun"></div>
+          <div class="cloud cloud--one"></div>
+          <div class="cloud cloud--two"></div>
+          <div class="sparkle sparkle--one">✦</div>
+          <div class="sparkle sparkle--two">✧</div>
+          <div class="speech-bubble" id="speech-bubble" aria-live="polite">Hi there! I'm Miso.</div>
+          <button class="cat" id="cat" type="button" aria-label="Pet Miso">
+            <span class="cat__tail"></span>
+            <span class="cat__body"></span>
+            <span class="cat__ear cat__ear--left"></span>
+            <span class="cat__ear cat__ear--right"></span>
+            <span class="cat__head">
+              <span class="cat__forehead"></span>
+              <span class="cat__eye cat__eye--left"><i></i></span>
+              <span class="cat__eye cat__eye--right"><i></i></span>
+              <span class="cat__cheek cat__cheek--left"></span>
+              <span class="cat__cheek cat__cheek--right"></span>
+              <span class="cat__muzzle">
+                <span class="cat__nose"></span>
+                <span class="cat__mouth"></span>
+              </span>
+              <span class="cat__whiskers cat__whiskers--left"></span>
+              <span class="cat__whiskers cat__whiskers--right"></span>
+            </span>
+            <span class="cat__paw cat__paw--left"></span>
+            <span class="cat__paw cat__paw--right"></span>
+          </button>
+          <div class="floor"></div>
+        </div>
+
+        <div class="stats">
+          <div class="stat">
+            <div class="stat__label"><span>♡</span> Happiness <b id="happy-value">72%</b></div>
+            <div class="meter"><span id="happy-meter"></span></div>
+          </div>
+          <div class="stat">
+            <div class="stat__label"><span>✦</span> Energy <b id="energy-value">68%</b></div>
+            <div class="meter meter--energy"><span id="energy-meter"></span></div>
+          </div>
+        </div>
+
+        <section class="say-box" aria-label="Talk to Miso">
+          <label for="say-input">Say something to Miso</label>
+          <form id="say-form">
+            <input id="say-input" name="message" maxlength="100" placeholder="Type a short message…" autocomplete="off">
+            <button type="submit" class="send-button" aria-label="Say message">➤</button>
+          </form>
+          <div class="say-options">
+            <p class="say-note" id="say-note" role="status">Checking for a speech voice…</p>
+            <button class="voice-test" id="voice-test" type="button">Test voice</button>
+          </div>
+        </section>
+
+        <div class="actions">
+          <button class="action action--treat" type="button" data-action="treat">
+            <span aria-hidden="true">🍓</span><span>Give treat</span>
+          </button>
+          <button class="action action--play" type="button" data-action="play">
+            <span aria-hidden="true">🧶</span><span>Play together</span>
+          </button>
+          <button class="action action--pet" type="button" data-action="pet">
+            <span aria-hidden="true">♡</span><span>Give a pet</span>
+          </button>
+        </div>
+      </section>
+      <p class="footer-note">An original little virtual-pet game. Come say hello anytime.</p>
+    </main>
+  </body>
+</html>

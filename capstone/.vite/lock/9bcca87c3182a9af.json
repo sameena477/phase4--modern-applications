@@ -1,0 +1,16 @@
+{
+  "command": "dev",
+  "root": "/home/sameensh615/Desktop/capstone5",
+  "configFile": "/home/sameensh615/Desktop/capstone5/NetPulse_Capstone6_Output/frontend/vite.config.ts",
+  "mode": "development",
+  "pid": 6339,
+  "startTime": "linux:1796200878:175074",
+  "urls": {
+    "local": [
+      "http://localhost:5174/"
+    ],
+    "network": [
+      "http://10.30.8.201:5174/"
+    ]
+  }
+}

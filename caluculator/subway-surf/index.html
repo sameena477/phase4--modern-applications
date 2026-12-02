@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#101b2c">
+    <title>Track Dash</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="game.js" defer></script>
+  </head>
+  <body>
+    <main class="game-shell">
+      <header class="topbar">
+        <a class="back-link" href="../index.html" aria-label="Back to calculator">←</a>
+        <div class="brand">
+          <span class="brand__mark" aria-hidden="true">✦</span>
+          <span>TRACK DASH</span>
+        </div>
+        <div class="coin-count" aria-label="Coins collected">
+          <span aria-hidden="true">●</span>
+          <span id="coin-count">0</span>
+        </div>
+      </header>
+
+      <section class="game-frame" aria-label="Track Dash endless runner">
+        <canvas id="game" aria-label="Game scene"></canvas>
+        <div class="score" aria-live="polite">
+          <span class="score__label">DISTANCE</span>
+          <strong id="score">0</strong>
+        </div>
+        <div class="overlay" id="overlay">
+          <div class="overlay__card">
+            <p class="eyebrow" id="overlay-eyebrow">READY TO RUN?</p>
+            <h1 id="overlay-title">Track Dash</h1>
+            <p class="overlay__copy" id="overlay-copy">Drive your car down the track, steer around traffic, and collect coins.</p>
+            <button id="start-button" type="button">Start running <span aria-hidden="true">→</span></button>
+            <p class="controls-hint">← → steer <span>·</span> A / D also work</p>
+          </div>
+        </div>
+        <div class="touch-controls" aria-label="Touch controls">
+          <button type="button" data-move="left" aria-label="Steer left">←</button>
+          <button type="button" data-move="right" aria-label="Steer right">→</button>
+        </div>
+      </section>
+      <p class="footer-note">A little trackside adventure. Best played with sound off and reflexes on.</p>
+    </main>
+  </body>
+</html>
